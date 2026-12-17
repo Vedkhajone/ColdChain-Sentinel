@@ -1,0 +1,47 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.local
+.env.*.local
+
+# AWS IoT Certificates & Keys (NEVER commit device certs or private keys)
+certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+aws-iot-certs/
+
+# Lambda deployment packages
+*.zip
+
+# Node / React Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Local test databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
